@@ -1,1 +1,1 @@
-# gradebook
+# This project can add and modify the grades of students! This project features options to add, update, and delete student grades, as well as being able to save and load the files on a CSV file. To run, simply open GradeBook.Java with a proper IDE (such as eclipse) and you're all set! Thomas Salguero
